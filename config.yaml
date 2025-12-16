@@ -1,0 +1,25 @@
+L: 1.0
+nx: 51
+t_final: 0.1
+dt: 1.0e-4
+alpha: 1.0
+scheme: crank_nicolson   # or explicit_euler
+
+boundary_conditions:
+  left:
+    type: dirichlet
+    value: 0.0
+  right:
+    type: dirichlet
+    value: 0.0
+
+initial_condition:
+  type: sine
+  params:
+    k: 1.0
+    A: 1.0
+
+output:
+  path: results/heat_solution.npy
+  format: npy        # or csv
+  save_every: 1
